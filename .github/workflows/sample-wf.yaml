@@ -8,9 +8,6 @@ jobs:
       - run: echo "ぶらんちめいは、${{ github.ref }}、りぽじとりめいは${{ github.repository }}、わーくふろうめいは、${{ github.workflow }}、わーくふろうらんあいでぃーは、${{ github.run_id }}、わーくふろうらんばんごうは、${{ github.run_number }}、わーくふろういべんとめいは、${{ github.event_name }}、わーくふろうあくたーは、${{ github.actor }}です"
       - name: checkout repository
         uses: actions/checkout@v4
-      - run:
-          echo: checkout repository
-          uses: actions/checkout@v4
       - run: echo "りぽじとりは、${{ github.repository }}がらんあーじょうにくろーんされました"
       - name: list files
         run: |
